@@ -3,7 +3,7 @@
 schema_version = 1
 hub = "enthali"                          # id of the single root node (type "hub")
 content_roots = ["content"]              # Markdown files here are parsed as graph nodes
-contract_roots = ["docs/web-contracts"]  # Change Contracts; not scanned for hard references
+contract_roots = ["docs/enthali.com Contracts"]  # Change Contracts; not scanned for hard references
 
 # Node frontmatter: `id` and `type`, optional `url` (site path that other files may name),
 # the reference fields listed under `refs` (each lists the types it may point to), and the

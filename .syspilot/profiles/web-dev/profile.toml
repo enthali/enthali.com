@@ -4,4 +4,4 @@ title = "Web Development"
 summary = "Contract-Driven Development for a static website: typed content graph, web impact analysis, and a web change contract."
 entry = "setup-admin.md"
 card = "profile.md"
-contracts = ["change.md"]
+contracts = ["web-change.md"]
