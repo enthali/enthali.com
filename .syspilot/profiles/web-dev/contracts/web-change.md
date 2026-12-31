@@ -4,7 +4,7 @@ This Contract governs every change to enthali.com pages, assets, styles, templat
 
 ## Definitions
 
-- **Graph:** the typed content graph declared in `ontology/ontology.toml`. Nodes are pages, features, releases, projects, and assets; frontmatter references are its edges.
+- **Graph:** the typed content graph declared in `ontology/web-ontology.toml`. Nodes are pages, features, releases, projects, and assets; frontmatter references are its edges.
 - **Seeds:** the node ids a change starts from. The Impact list is computed from them with `syspilot.web-graph impact <id>` before implementation.
 - **Impact list:** the `### Impact` record. It lists every file the change touches or affects, one per line as ``- `path` ``. It is the contract: `syspilot.web-graph check` fails when the branch changes a file that is not listed, or when a file affected by the change is missing.
 - **Hard reference:** a file that names another file or a page URL in its text, such as an image source or a link. Graph edges do not see these; `impact` finds them by text search.

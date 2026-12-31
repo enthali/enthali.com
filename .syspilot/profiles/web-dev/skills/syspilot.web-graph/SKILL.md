@@ -16,7 +16,7 @@ python .syspilot/profiles/web-dev/skills/syspilot.web-graph/scripts/graph.py imp
 python .syspilot/profiles/web-dev/skills/syspilot.web-graph/scripts/graph.py check --base development --impact <contract.md>
 ```
 
-`--root` and `--ontology` override the repository root and the ontology file. The default ontology is `.syspilot/profiles/web-dev/ontology/ontology.toml`.
+`--root` and `--ontology` override the repository root and the ontology file. The default ontology is `.syspilot/profiles/web-dev/ontology/web-ontology.toml`.
 
 ## Nodes
 

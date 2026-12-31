@@ -20,7 +20,7 @@ from collections import defaultdict, deque
 from dataclasses import dataclass, field
 from pathlib import Path
 
-DEFAULT_ONTOLOGY = Path(".syspilot/profiles/web-dev/ontology/ontology.toml")
+DEFAULT_ONTOLOGY = Path(".syspilot/profiles/web-dev/ontology/web-ontology.toml")
 ID_PATTERN = re.compile(r"[a-z0-9][a-z0-9-]*")
 KEY_PATTERN = re.compile(r"([A-Za-z_][A-Za-z0-9_]*):(.*)")
 IMPACT_ITEM = re.compile(r"- `([^`]+)`")
